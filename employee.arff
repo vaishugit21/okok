@@ -1,0 +1,39 @@
+@relation employee_database
+
+@attribute EmployeeID numeric
+@attribute Age numeric
+@attribute Department {HR, Sales, IT, Marketing, Finance}
+@attribute Salary numeric
+@attribute Gender {Male, Female}
+
+@data
+1, 25, IT, 55, Male
+2, 30, Sales, 45, Female
+3, 28, Marketing, 50, Male
+4, 35, HR, 60, Female
+5, 40, Finance, 70, Male
+6, 23, IT, 48, Female
+7, 31, Sales, 52, Male
+8, 29, Marketing, 49, Female
+9, 33, HR, 58, Male
+10, 38, Finance, 65, Female
+11, 27, IT, 53, Male
+12, 36, Sales, 62, Female
+13, 34, Marketing, 57, Male
+14, 39, HR, 66, Female
+15, 41, Finance, 72, Male
+16, 24, IT, 46, Female
+17, 32, Sales, 54, Male
+18, 30, Marketing, 50, Female
+19, 37, HR, 64, Male
+20, 42, Finance, 75, Female
+21, 26, IT, 51, Male
+22, 33, Sales, 55, Female
+23, 29, Marketing, 48, Male
+24, 35, HR, 60, Female
+25, 40, Finance, 70, Male
+26, 28, IT, 52, Female
+27, 31, Sales, 53, Male
+28, 27, Marketing, 49, Female
+29, 36, HR, 63, Male
+30, 43, Finance, 76, Female

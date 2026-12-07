@@ -1,0 +1,21 @@
+@RELATION Student
+@ATTRIBUTE Student ID NUMERIC
+@ATTRIBUTE Age NUMERIC
+@ATTRIBUTE Gender  STRING
+@ATTRIBUTE Studyhour NUMERIC
+@ATTRIBUTE Attendence NUMERIC
+@ATTRIBUTE Marks NUMERIC
+@ATTRIBUTE Result STRING
+@data
+1,17,female,2,65,40,fail
+2,18,male,4,75,55,pass
+3,18,female,5,80,75,pass
+4,16,male,6,85,80,pass
+5,17,male,2,60,45,fail
+6,20,female,6,70,80,pass
+7,19,female,5,80,85,pass
+8,18,male,3,60,?,fail
+9,17,?,2,75,55,pass
+10,20,female,4,75,55,pass
+
+

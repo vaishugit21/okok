@@ -1,0 +1,18 @@
+@relation student_data
+@attribute age numeric
+@attribute marks numeric
+@attribute performance {pr,ag,gd}
+@data
+19,80,ag
+20,70,ag
+18,60,pr
+17,90,gd
+19,70,ag
+20,95,gd
+16,80,ag
+17,65,pr
+20,60,pr
+17,90,gd
+20,19,gd
+19,80,ag
+20,70,ag
